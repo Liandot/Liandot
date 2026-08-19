@@ -1,4 +1,4 @@
 ## Hi there 👋
-- 🔭 I’m currently working on AI safety.
-- 🌱 I’m currently learning Embodied AI.
-- ⚡ Fun fact: TMI for me.
+- 🔭 I’m currently a PhD student working on AI security.
+- 🌱 I’m currently interested in Embodied AI.
+- ⚡ Fun fact: Roguelike fan & American TV show addict.
